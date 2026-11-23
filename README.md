@@ -44,14 +44,7 @@ Our goal is to make scholarship opportunities easier and more accessible for eve
 
 <!-- Add your project screenshots here -->
 
-## ⚙️ Installation
 
-```bash
-git clone https://github.com/USERNAME/GRANTLY.git
-cd GRANTLY
-npm install
-npm run dev
-```
 
 ## 🔮 Future Enhancements
 

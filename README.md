@@ -40,9 +40,7 @@ Our goal is to make scholarship opportunities easier and more accessible for eve
 
 </div>
 
-## 📸 Project Preview
 
-<!-- Add your project screenshots here -->
 
 
 

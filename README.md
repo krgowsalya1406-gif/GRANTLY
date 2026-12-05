@@ -18,7 +18,7 @@
 
 **GRANTLY** is a smart scholarship discovery and management platform designed to help students find suitable scholarships, understand eligibility, manage applications and track important deadlines.
 
-Our goal is to make scholarship opportunities easier and more accessible for every student.
+
 
 ## 🚀 Features
 

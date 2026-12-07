@@ -50,7 +50,6 @@
 - 📄 Smart document management
 - 🔔 Automated deadline notifications
 - 📈 Scholarship analytics
-- 🎯 Personalized scholarship matching
 
 ## 👩‍💻 Developer
 

@@ -49,7 +49,7 @@
 - 🤖 AI-powered scholarship recommendations
 - 📄 Smart document management
 - 🔔 Automated deadline notifications
-- 📈 Scholarship analytics
+  
 
 ## 👩‍💻 Developer
 

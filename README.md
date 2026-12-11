@@ -30,7 +30,7 @@
 | ❤️ Save Scholarships | Bookmark interesting scholarships |
 | 📋 My Applications | Track scholarship applications |
 | ⏰ Deadline Reminders | Never miss an important deadline |
-| 📊 Dashboard | Monitor scholarship activities |
+
 
 ## 💻 Tech Stack
 
